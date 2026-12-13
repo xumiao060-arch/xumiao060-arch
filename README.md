@@ -39,7 +39,7 @@ _Contributor and Plugin Developer of **[@AstrBotDevs/AstrBot<img src="https://av
 </div>
 
 <br/>
-<img src="./assets/苍彼.png" alt="苍之彼方的四重奏" style="display:block;margin-left: auto;margin-right: auto;">
+<img src="‎assets/苍彼.png" alt="苍之彼方的四重奏" style="display:block;margin-left: auto;margin-right: auto;">
 <br/>
 <br/>
 <img src="‎assets/雪miku.png" alt="雪Miku" style="display:block;margin-left: auto;margin-right: auto;">
