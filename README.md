@@ -3,7 +3,7 @@
 -->
 
 <!-- 在线生成的流动波浪横幅；可直接修改 text、color 与 desc 参数。 -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:080A16,45:25224D,72:AD4B8C,100:F4A6C1&text=花枫&fontColor=FFFFFF&fontSize=48&fontAlignY=39&desc=build%20with%20curiosity%20%E2%9C%A6&descAlignY=60&descSize=16&animation=fadeIn" alt="HUAFENG0" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:080A16,45:25224D,72:AD4B8C,100:F4A6C1&text=见雪&fontColor=FFFFFF&fontSize=48&fontAlignY=39&desc=build%20with%20curiosity%20%E2%9C%A6&descAlignY=60&descSize=16&animation=fadeIn" alt="JIANXUE" />
 
 <!-- thanks for:https://github.com/NolanHo/NolanHo -->
 > <p align="left"><em>
