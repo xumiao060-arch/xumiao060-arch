@@ -4,7 +4,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:080A16,45:25224D,72:AD4B8C,100:F4A6C1&text=HUAFENG0&fontColor=FFFFFF&fontSize=48&fontAlignY=39&desc=build%20with%20curiosity%20%E2%9C%A6&descAlignY=60&descSize=16&animation=fadeIn" alt="大大枫" />
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:080A16,45:25224D,72:AD4B8C,100:F4A6C1&text=花枫&fontColor=FFFFFF&fontSize=48&fontAlignY=39&desc=build%20with%20curiosity%20%E2%9C%A6&descAlignY=60&descSize=16&animation=fadeIn" alt="HUAFENG0" />
 
-<!-- thanks for:https://github.com/NolanHo/NolanHo -->
+<!-- thanks for:https://github.com/xumiao060-arch/xumiao060-arch -->
 > <p align="left"><em>
 >     inner peace
 >     <br>
